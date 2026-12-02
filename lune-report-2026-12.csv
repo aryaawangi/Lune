@@ -1,0 +1,6 @@
+﻿"Date","Type","Title","Category","Amount","Payment method","Description"
+"2026-12-01","income","Monthly salary","Salary","62000.00","Bank transfer","December salary"
+"2026-12-01","expense","December rent","Bills & utilities","18000.00","UPI","Monthly apartment rent"
+"2026-12-01","expense","Weekly groceries","Food","2340.00","UPI","Fresh produce and pantry essentials"
+"2026-12-02","expense","Metro card top-up","Transportation","500.00","Card","Commute for the week"
+"2026-12-02","expense","Lunch with friends","Food","680.00","UPI","Lunch near the office"

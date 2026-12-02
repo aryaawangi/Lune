@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#514263">
+  <title>Budget | LUNÉ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="app-page">
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="LUNÉ home"><svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><path d="M27.2 4.8a17.5 17.5 0 1 0 12 30.1A18.6 18.6 0 0 1 27.2 4.8Z" fill="currentColor"/><path d="m33 5.2 1.15 3.3 3.3 1.15-3.3 1.15L33 14.1l-1.15-3.3-3.3-1.15 3.3-1.15L33 5.2Z" fill="#A78BCB"/><circle cx="21" cy="22" r="5.1" fill="none" stroke="#FBFAFE" stroke-width="1.5"/><path d="M21 18.7v6.6m2-5.3c-.7-1-3.8-1-4 .35-.3 1.6 4.1.75 4 2.45-.1 1.5-3.3 1.65-4.5.25" fill="none" stroke="#FBFAFE" stroke-linecap="round" stroke-width="1.2"/></svg><span class="brand-word">LUNÉ</span></a>
+      <input class="menu-check" type="checkbox" id="menu-check" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <label class="menu-toggle" for="menu-check" aria-hidden="true"><span></span><span></span><span></span></label>
+      <div class="nav-links" id="primary-navigation"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="dashboard.html">Dashboard</a><a class="nav-link" href="transactions.html">Transactions</a><a class="nav-link nav-link-current" href="budget.html" aria-current="page">Budget</a><a class="nav-link" href="savings.html">Savings</a><a class="nav-link" href="reports.html">Reports</a><a class="nav-link" href="tips.html">Tips</a><a class="nav-link" href="profile.html">Profile</a></div>
+    </nav>
+  </header>
+  <div class="app-shell">
+    <div class="app-main">
+      <header class="app-topbar"><span class="topbar-welcome" id="user-greeting">Welcome back</span><div class="topbar-right"><time class="topbar-date" id="current-date"></time><span class="profile-chip" id="profile-chip" aria-label="Profile">L</span></div></header>
+      <main class="page-content">
+        <section class="page-heading"><div><span class="page-kicker">Choose a pace that feels right</span><h1>Your monthly budget</h1><p>Keep a gentle eye on spending, one category at a time.</p></div></section>
+        <section class="budget-overview" aria-label="Monthly budget overview"><div><h2 id="budget-month-title">This month’s plan</h2><p id="budget-overview-note">Your monthly category limits compared with recorded spending.</p></div><div class="budget-overview-value" id="budget-overview-value">—</div></section>
+        <section class="panel form-panel">
+          <header class="panel-header"><div><h2 class="panel-title">Set a category limit</h2><p class="panel-subtitle">Create a new budget or update an existing category.</p></div></header>
+          <form id="budget-form">
+            <div class="form-grid form-grid-three">
+              <div class="field"><label for="budget-category">Category</label><select id="budget-category" name="category" required></select></div>
+              <div class="field"><label for="budget-limit">Monthly limit (₹)</label><input id="budget-limit" name="limit" type="number" min="0.01" step="0.01" required placeholder="e.g. 8000"></div>
+              <div class="field"><label for="budget-month">Budget month</label><input id="budget-month" type="month" disabled></div>
+            </div>
+            <p class="form-message" id="budget-form-message" aria-live="polite"></p>
+            <div class="form-actions"><button class="button button-primary" type="submit">Save budget</button></div>
+          </form>
+        </section>
+        <section class="panel">
+          <header class="panel-header"><div><h2 class="panel-title">Category budgets</h2><p class="panel-subtitle">Progress is calculated from this month’s expense transactions.</p></div></header>
+          <div class="budget-grid" id="budget-list"></div>
+          <div class="empty-state" id="budget-empty" hidden><strong>No budgets yet</strong>Add a category limit above to get started.</div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

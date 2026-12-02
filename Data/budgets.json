@@ -1,0 +1,9 @@
+[
+  { "id": "budget-food", "category": "Food", "limit": 9000 },
+  { "id": "budget-shopping", "category": "Shopping", "limit": 5000 },
+  { "id": "budget-transport", "category": "Transportation", "limit": 3500 },
+  { "id": "budget-entertainment", "category": "Entertainment", "limit": 3000 },
+  { "id": "budget-education", "category": "Education", "limit": 2500 },
+  { "id": "budget-bills", "category": "Bills & utilities", "limit": 22000 },
+  { "id": "budget-health", "category": "Health", "limit": 2500 }
+]

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBFAFE">
+  <meta name="description" content="Make room for what matters with LUNÉ, a thoughtful personal finance tracker for everyday life.">
+  <title>LUNÉ — Make room for what matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="LUNÉ home">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M27.2 4.8a17.5 17.5 0 1 0 12 30.1A18.6 18.6 0 0 1 27.2 4.8Z" fill="currentColor"/>
+          <path d="m33 5.2 1.15 3.3 3.3 1.15-3.3 1.15L33 14.1l-1.15-3.3-3.3-1.15 3.3-1.15L33 5.2Z" fill="#A78BCB"/>
+          <circle cx="21" cy="22" r="5.1" fill="none" stroke="#FBFAFE" stroke-width="1.5"/>
+          <path d="M21 18.7v6.6m2-5.3c-.7-1-3.8-1-4 .35-.3 1.6 4.1.75 4 2.45-.1 1.5-3.3 1.65-4.5.25" fill="none" stroke="#FBFAFE" stroke-linecap="round" stroke-width="1.2"/>
+        </svg>
+        <span class="brand-word">LUNÉ</span>
+      </a>
+
+      <input class="menu-check" type="checkbox" id="menu-check" aria-label="Toggle navigation" aria-controls="primary-navigation" aria-expanded="false">
+      <label class="menu-toggle" for="menu-check" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-links" id="primary-navigation">
+        <a class="nav-link nav-link-current" href="index.html" aria-current="page">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="transactions.html">Transactions</a>
+        <a class="nav-link" href="budget.html">Budget</a>
+        <a class="nav-link" href="savings.html">Savings</a>
+        <a class="nav-link" href="reports.html">Reports</a>
+        <a class="nav-link" href="tips.html">Tips</a>
+        <a class="nav-link" href="profile.html">Profile</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span aria-hidden="true">✦</span> A softer way to manage money</span>
+        <h1 id="hero-title">Make room for<br><em>what matters.</em></h1>
+        <p class="hero-description">A little more clarity. A lot less money stress. LUNÉ brings your spending, saving and plans into one calm place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="dashboard.html">Get started <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-footnote">
+          <span class="avatar-stack" aria-hidden="true"><i>M</i><i>A</i><i>S</i></span>
+          <span>Small steps. A brighter money picture.</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" role="img" aria-label="Illustrated preview of a LUNÉ personal finance overview">
+        <span class="visual-orbit visual-orbit-one"></span>
+        <span class="visual-orbit visual-orbit-two"></span>
+        <span class="visual-sparkle sparkle-top" aria-hidden="true">✦</span>
+        <span class="visual-sparkle sparkle-bottom" aria-hidden="true">✧</span>
+        <div class="overview-card">
+          <div class="overview-header">
+            <span class="overview-brand"><span class="mini-crescent" aria-hidden="true">◒</span> YOUR OVERVIEW</span>
+            <span class="overview-more" aria-hidden="true">•••</span>
+          </div>
+          <p class="overview-label">Available balance</p>
+          <p class="overview-amount">₹48,650<span>.00</span></p>
+          <p class="overview-change"><span aria-hidden="true">↗</span> 8.4% <span class="overview-period">this month</span></p>
+          <div class="chart-preview" aria-hidden="true">
+            <div class="chart-guides"></div>
+            <svg viewBox="0 0 420 110" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="preview-fill" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0" stop-color="#C9B2E0" stop-opacity=".48"/>
+                  <stop offset="1" stop-color="#C9B2E0" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 85C30 77 40 88 68 64S105 70 132 51s39 21 65-3 34 7 58-13 34 16 64-9 39 12 66-8 20 6 35-8v96H0Z" fill="url(#preview-fill)"/>
+              <path d="M0 85C30 77 40 88 68 64S105 70 132 51s39 21 65-3 34 7 58-13 34 16 64-9 39 12 66-8 20 6 35-8" fill="none" stroke="#9E80C2" stroke-linecap="round" stroke-width="3"/>
+              <circle cx="385" cy="18" r="5" fill="#FFF" stroke="#9E80C2" stroke-width="3"/>
+            </svg>
+            <div class="chart-months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+          </div>
+          <div class="overview-legend">
+            <span><i class="legend-dot income-dot"></i> Income <strong>₹62,000</strong></span>
+            <span><i class="legend-dot expense-dot"></i> Spent <strong>₹13,350</strong></span>
+          </div>
+        </div>
+        <div class="float-card goal-card">
+          <span class="goal-icon" aria-hidden="true">◎</span>
+          <span class="goal-copy"><small>SAVINGS GOAL</small><strong>Trip to Kyoto</strong></span>
+          <span class="goal-progress-text">68%</span>
+          <span class="goal-progress"><i></i></span>
+        </div>
+        <div class="float-card mindful-card">
+          <span class="mindful-icon" aria-hidden="true">✦</span>
+          <span><strong>You're finding your flow</strong><small>3 weeks of mindful spending</small></span>
+        </div>
+      </div>
+      <span class="hero-caption" aria-hidden="true">YOUR MONEY, IN A MORE MEANINGFUL LIGHT</span>
+    </section>
+
+    <div class="promise-strip" aria-label="LUNÉ principles">
+      <div class="container promise-items">
+        <span>Made for real life</span><i aria-hidden="true"></i>
+        <span>Clear, not complicated</span><i aria-hidden="true"></i>
+        <span>Your goals, your pace</span>
+      </div>
+    </div>
+
+    <section class="section container" id="features" aria-labelledby="features-title">
+      <header class="section-heading">
+        <span class="eyebrow">A clearer view of your money</span>
+        <h2 id="features-title">Everything in its <em>right place.</em></h2>
+        <p>Less time piecing it together. More energy for the life you’re building.</p>
+      </header>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-primary">
+          <span class="feature-icon lavender-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><rect x="5" y="7" width="22" height="19" rx="4"/><path d="M5 13h22M11 20h4"/></svg>
+          </span>
+          <h3>Know where you stand</h3>
+          <p>See income, spending and what’s left at a glance—without the spreadsheet scramble.</p>
+          <div class="mini-balance">
+            <span>This month</span><strong>₹48,650</strong><small>Available to you</small>
+            <div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon peach-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M6 24V9m0 15h21M11 20l5-6 4 3 7-9"/><path d="M22 8h5v5"/></svg>
+          </span>
+          <h3>Spend with intention</h3>
+          <p>Understand your habits with simple categories and gentle budget check-ins.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon sage-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg>
+          </span>
+          <h3>Save for your someday</h3>
+          <p>Turn the things you’re dreaming about into goals you can steadily move toward.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container how-layout">
+        <div class="how-copy">
+          <span class="eyebrow">A fresh start, made simple</span>
+          <h2 id="how-title">Your money story,<br><em>one step at a time.</em></h2>
+          <p>No complicated setup or finance degree needed. Just a few small steps toward feeling more in control.</p>
+          <a class="text-link" href="dashboard.html">Take a look inside <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="steps-list">
+          <article class="step">
+            <span class="step-number">01</span>
+            <div><h3>Bring it all together</h3><p>Add your income and everyday spending in one simple place.</p></div>
+            <span class="step-check" aria-hidden="true">✓</span>
+          </article>
+          <article class="step">
+            <span class="step-number">02</span>
+            <div><h3>Find your rhythm</h3><p>Set a budget that fits your life—not someone else’s rules.</p></div>
+            <span class="step-check" aria-hidden="true">✓</span>
+          </article>
+          <article class="step">
+            <span class="step-number">03</span>
+            <div><h3>Make space for what matters</h3><p>Watch your progress add up, one thoughtful choice at a time.</p></div>
+            <span class="step-check" aria-hidden="true">✦</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section container" id="about" aria-labelledby="about-title">
+      <div class="about-art" aria-hidden="true">
+        <div class="about-orb">
+          <span class="about-moon">☾</span><span class="about-star">✦</span>
+          <span class="about-phrase">A little more<br>room to breathe</span>
+        </div>
+        <span class="about-caption">CLARITY · CARE · YOUR OWN PACE</span>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">A kinder kind of finance</span>
+        <h2 id="about-title">Money is a tool.<br><em>Your life is the point.</em></h2>
+        <p>LUNÉ is here to make the money side of life feel a little lighter. No judgment, no pressure to be perfect—just thoughtful tools to help you see the bigger picture and make choices that feel like yours.</p>
+        <ul class="benefit-list">
+          <li><span aria-hidden="true">✦</span> Clarity over complexity</li>
+          <li><span aria-hidden="true">✦</span> Progress over perfection</li>
+          <li><span aria-hidden="true">✦</span> Your goals, at your own pace</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="testimonial-section" aria-labelledby="testimonials-title">
+      <div class="container testimonial-content">
+        <span class="eyebrow">Little wins, adding up</span>
+        <h2 id="testimonials-title">A calmer money day<br>can change <em>a lot.</em></h2>
+        <div class="testimonial-grid">
+          <figure class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“I finally feel like I know where my money goes. It’s helped me make a plan that actually feels doable.”</blockquote>
+            <figcaption><span class="person-avatar">P</span><span><strong>Priya S.</strong><small>Student · Pune</small></span></figcaption>
+          </figure>
+          <figure class="testimonial-card testimonial-featured">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Saving used to feel like an afterthought. Now I can see my little steps getting me closer to a trip I’ve dreamed about.”</blockquote>
+            <figcaption><span class="person-avatar">A</span><span><strong>Arjun M.</strong><small>Designer · Bengaluru</small></span></figcaption>
+          </figure>
+          <figure class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>“Simple, lovely, and never makes me feel bad about a coffee. That’s exactly the kind of money app I wanted.”</blockquote>
+            <figcaption><span class="person-avatar">N</span><span><strong>Neha R.</strong><small>Teacher · Mumbai</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="testimonial-note">Sample testimonials for demonstration purposes.</p>
+      </div>
+    </section>
+
+    <section class="closing-section container" id="contact" aria-labelledby="closing-title">
+      <div class="closing-card">
+        <span class="closing-sparkles" aria-hidden="true">✦ <i>✧</i> ✦</span>
+        <span class="eyebrow">Your next chapter starts here</span>
+        <h2 id="closing-title">A little clarity can<br>make <em>room for a lot.</em></h2>
+        <p>Take a breath. Get a clearer picture. Start where you are.</p>
+        <a class="button button-light" href="dashboard.html">Get started with LUNÉ <span aria-hidden="true">↗</span></a>
+        <small>No pressure. Just a fresh perspective.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="LUNÉ home">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M27.2 4.8a17.5 17.5 0 1 0 12 30.1A18.6 18.6 0 0 1 27.2 4.8Z" fill="currentColor"/>
+            <path d="m33 5.2 1.15 3.3 3.3 1.15-3.3 1.15L33 14.1l-1.15-3.3-3.3-1.15 3.3-1.15L33 5.2Z" fill="#A78BCB"/>
+            <circle cx="21" cy="22" r="5.1" fill="none" stroke="#FBFAFE" stroke-width="1.5"/>
+            <path d="M21 18.7v6.6m2-5.3c-.7-1-3.8-1-4 .35-.3 1.6 4.1.75 4 2.45-.1 1.5-3.3 1.65-4.5.25" fill="none" stroke="#FBFAFE" stroke-linecap="round" stroke-width="1.2"/>
+          </svg>
+          <span class="brand-word">LUNÉ</span>
+        </a>
+        <p>Make room for what matters.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a><a href="#features">Features</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </div>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 LUNÉ. A thoughtful start to your money story.</span>
+      <span>Designed with care <i aria-hidden="true">✦</i></span>
+    </div>
+  </footer>
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

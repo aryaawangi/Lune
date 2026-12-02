@@ -1,0 +1,9 @@
+{
+  "name": "Arya Wangi",
+  "email": "arya.wangi@example.com",
+  "currency": "INR",
+  "monthlyIncome": 62000,
+  "openingBalance": 125000,
+  "notifications": true,
+  "theme": "light"
+}

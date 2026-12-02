@@ -1,0 +1,152 @@
+[
+  {
+    "id": "tx-20261201-salary",
+    "title": "Monthly salary",
+    "type": "income",
+    "amount": 62000,
+    "category": "Salary",
+    "date": "2026-12-01",
+    "method": "Bank transfer",
+    "description": "December salary"
+  },
+  {
+    "id": "tx-20261201-rent",
+    "title": "December rent",
+    "type": "expense",
+    "amount": 18000,
+    "category": "Bills & utilities",
+    "date": "2026-12-01",
+    "method": "UPI",
+    "description": "Monthly apartment rent"
+  },
+  {
+    "id": "tx-20261201-groceries",
+    "title": "Weekly groceries",
+    "type": "expense",
+    "amount": 2340,
+    "category": "Food",
+    "date": "2026-12-01",
+    "method": "UPI",
+    "description": "Fresh produce and pantry essentials"
+  },
+  {
+    "id": "tx-20261202-metro",
+    "title": "Metro card top-up",
+    "type": "expense",
+    "amount": 500,
+    "category": "Transportation",
+    "date": "2026-12-02",
+    "method": "Card",
+    "description": "Commute for the week"
+  },
+  {
+    "id": "tx-20261202-lunch",
+    "title": "Lunch with friends",
+    "type": "expense",
+    "amount": 680,
+    "category": "Food",
+    "date": "2026-12-02",
+    "method": "UPI",
+    "description": "Lunch near the office"
+  },
+  {
+    "id": "tx-20261130-internet",
+    "title": "Internet bill",
+    "type": "expense",
+    "amount": 999,
+    "category": "Bills & utilities",
+    "date": "2026-11-30",
+    "method": "UPI",
+    "description": "Home broadband"
+  },
+  {
+    "id": "tx-20261128-freelance",
+    "title": "Design project",
+    "type": "income",
+    "amount": 8500,
+    "category": "Freelance",
+    "date": "2026-11-28",
+    "method": "Bank transfer",
+    "description": "Logo and brand identity project"
+  },
+  {
+    "id": "tx-20261127-electricity",
+    "title": "Electricity bill",
+    "type": "expense",
+    "amount": 1460,
+    "category": "Bills & utilities",
+    "date": "2026-11-27",
+    "method": "UPI",
+    "description": "Monthly electricity"
+  },
+  {
+    "id": "tx-20261126-book",
+    "title": "Personal finance book",
+    "type": "expense",
+    "amount": 720,
+    "category": "Education",
+    "date": "2026-11-26",
+    "method": "Card",
+    "description": "A book on mindful money habits"
+  },
+  {
+    "id": "tx-20261124-cafe",
+    "title": "Coffee and pastry",
+    "type": "expense",
+    "amount": 390,
+    "category": "Food",
+    "date": "2026-11-24",
+    "method": "UPI",
+    "description": "Saturday cafe visit"
+  },
+  {
+    "id": "tx-20261122-movie",
+    "title": "Movie night",
+    "type": "expense",
+    "amount": 850,
+    "category": "Entertainment",
+    "date": "2026-11-22",
+    "method": "Card",
+    "description": "Tickets and snacks"
+  },
+  {
+    "id": "tx-20261120-clothes",
+    "title": "Winter essentials",
+    "type": "expense",
+    "amount": 1950,
+    "category": "Shopping",
+    "date": "2026-11-20",
+    "method": "Card",
+    "description": "Warm layers for the season"
+  },
+  {
+    "id": "tx-20261118-savings",
+    "title": "November savings",
+    "type": "income",
+    "amount": 5000,
+    "category": "Other income",
+    "date": "2026-11-18",
+    "method": "Bank transfer",
+    "description": "Side project payment"
+  },
+  {
+    "id": "tx-20261116-ride",
+    "title": "Cab ride",
+    "type": "expense",
+    "amount": 460,
+    "category": "Transportation",
+    "date": "2026-11-16",
+    "method": "UPI",
+    "description": "Ride home after a late meeting"
+  },
+  {
+    "id": "tx-20261113-pharmacy",
+    "title": "Pharmacy",
+    "type": "expense",
+    "amount": 540,
+    "category": "Health",
+    "date": "2026-11-13",
+    "method": "UPI",
+    "description": "Everyday health essentials"
+  }
+]

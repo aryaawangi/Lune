@@ -1,0 +1,23 @@
+[
+  {
+    "id": "goal-travel",
+    "name": "Trip to Kyoto",
+    "target": 120000,
+    "saved": 42000,
+    "targetDate": "2027-10-01"
+  },
+  {
+    "id": "goal-emergency",
+    "name": "Emergency cushion",
+    "target": 150000,
+    "saved": 67500,
+    "targetDate": "2027-12-31"
+  },
+  {
+    "id": "goal-laptop",
+    "name": "New laptop",
+    "target": 85000,
+    "saved": 85000,
+    "targetDate": "2026-11-30"
+  }
+]
